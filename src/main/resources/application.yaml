@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: SpringAI
+  ai:
+    openai:
+      api-key: "disabled"
+    model:
+      chat: google-genai
+    google:
+      genai:
+        api-key: AIzaSyBZxM0LgYpU3UE5LL9AGiMw8VXqD2ucrVM
